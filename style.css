@@ -417,7 +417,7 @@ body{
     height: 400px;
     margin: auto;
     padding: 8%; 
-    background-image: url(../proj1/css/website-banner-08_wide-gym.jpg);
+    background-image: url(css/website-banner-08_wide-gym.jpg);
     border-radius: 16px;
     margin-top: 70px;
     background-position: center;
@@ -545,7 +545,7 @@ body{
 }
 /* /////////////////////////////////////////////////////////////////////////////// */
 .job-container{
-    background-image: url(../proj1/css/lobby-portman-ritz-carlton-2000_1546545445.jpg);
+    background-image: url(css/lobby-portman-ritz-carlton-2000_1546545445.jpg);
     background-attachment: fixed;
     background-position: center;
     background-repeat: no-repeat;
